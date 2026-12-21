@@ -1,0 +1,22 @@
+{
+  "name": "student-record-management-api",
+  "version": "1.0.0",
+  "description": "SET A - Student Record Management API built with Node.js, Express.js and Mongoose (MongoDB)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "express",
+    "mongoose",
+    "mongodb",
+    "rest-api",
+    "crud"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0",
+    "mongoose": "^9.13.6"
+  }
+}
